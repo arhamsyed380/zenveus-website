@@ -1,0 +1,30 @@
+import { ApproachContent } from "./ourApproach";
+
+export const uiUxDesignApproach: ApproachContent = {
+  title: "You've got this!",
+  subtitle: "Got what?",
+  description: "A killer product or online business idea, right?",
+  messages: [
+    { type: "normal", text: "You've got this!" },
+    { type: "normal", text: "Got what?" },
+    { type: "red", text: "A killer product or online business idea, right?" },
+    { type: "normal", text: "Maybe it’s sitting in your head, or maybe it’s already built. But here’s the catch: your UI is a mess. And users don’t get it." },
+    { type: "normal", text: "The interface feels off. Buttons are in weird places. And the whole thing is as confusing as a poorly written instruction manual. 🤷‍♂️" },
+    { type: "red", text: "We get it. You didn’t sign up for a “designer” who doesn’t get your users." },
+    { type: "highlight", text: "You wanted something smooth. Something users would get right away." },
+    { type: "normal", text: "Instead, what you’ve got is a clunky mess that leaves people wondering, “What was the point of this?” 😬" },
+    { type: "red", text: "Now, picture this:" },
+    { type: "normal", text: "Your interface is a joy to use." },
+    { type: "normal", text: "Every button, every swipe, every scroll feels just right." },
+    { type: "normal", text: "It’s intuitive. It’s simple. Your users know exactly what to do and love doing it. 😍" },
+    { type: "highlight", text: "And you? You’re seeing conversion rates spike because you didn’t just make something pretty — you made something smart." },
+    { type: "normal", text: "At Zenveus, we take your product and turn it into an experience that your users love and remember." },
+    { type: "red", text: "From wireframes to final launch." },
+    { type: "highlight", text: "we design interfaces that don’t just “look good” — they work, they connect, and they convert." },
+    { type: "normal", text: "No more messy, broken, or “meh” designs." },
+    { type: "normal", text: "We create experiences that make your users feel like they’re using the future." },
+    { type: "normal", text: "So whether you’re launching a fresh app, redesigning a clunky interface, or making your first step into the digital world — we’re your team. 🙌" },
+    { type: "red", text: "Let’s design something users can’t put down. 💡🖱️" },
+  ],
+  image: "/images/ourAproach/uiux.png",
+}; 
